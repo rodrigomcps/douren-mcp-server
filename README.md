@@ -6,16 +6,16 @@ Official Model Context Protocol (MCP) server for **[Douren Systems](https://dour
 - **Discovery Manifests:** [`/.well-known/mcp.json`](https://dourensystems.com/.well-known/mcp.json) · [`/.well-known/agent-card.json`](https://dourensystems.com/.well-known/agent-card.json) · [`/llms.txt`](https://dourensystems.com/llms.txt)
 - **Authentication:** None required (public read-only capabilities, pricing structure, compliance guardrails, and diagnostic scoping)
 
-## Available Tools
+## Available Tools (6 Live Tools)
 
 | Tool | Description |
 |---|---|
-| `get_company_profile` | Canonical profile, services, deployment model (client-cloud or private infrastructure), governance, and contact paths |
-| `get_pricing_and_phases` | Fixed-phase engagement structure, diagnostic starting model, and code handover terms |
-| `get_pe_portfolio_playbooks` | Private equity 100-day pilot, post-acquisition ERP reporting, margin reconciliation, and 13-week cash forecasting blueprints |
-| `get_compliance_and_security` | GDPR Art. 28 DPA, sub-processors, own-cloud option, EU AI Act, NIS2, and DORA operational posture |
-| `generate_ic_scope` | Generates a structured 100-day Investment Committee / executive diagnostic brief + pre-filled NDA inquiry link |
-| `assess_eu_compliance_readiness` | Evaluates EU AI Act, NIS2, and DORA deployment guardrails for European portfolio and operating companies |
+| `check_fit` | Check whether an operating company or PE portfolio company fits Douren Systems and which service lines apply |
+| `get_security_and_dpa` | Verified security, own-cloud hosting, GDPR Art. 28 DPA, NDA, code ownership, EU AI Act, NIS2, and DORA facts |
+| `estimate_diagnostic_scope` | Phased engagement model, paid diagnostic deliverables, baseline measurement, and pricing structure |
+| `submit_intro_brief` | Submit an introductory inquiry directly into the EU enquiry queue (founder Rodrigo Campos leads the first call) |
+| `generate_ic_scope` | Generate an Investment Committee / executive 100-day diagnostic scope brief + pre-filled NDA inquiry URL |
+| `assess_eu_compliance_readiness` | Evaluate applicable EU AI Act, NIS2, DORA, and GDPR Article 28 deployment guardrails |
 
 ## Quick Connect
 
@@ -36,10 +36,3 @@ curl -sS -X POST https://dourensystems.com/mcp \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
 ```
-
-## Links
-- Website: [https://dourensystems.com](https://dourensystems.com)
-- Private Equity: [https://dourensystems.com/private-equity](https://dourensystems.com/private-equity)
-- Scope Builder: [https://dourensystems.com/tools/scope-builder](https://dourensystems.com/tools/scope-builder)
-- Security & Sub-processors: [https://dourensystems.com/security/subprocessors](https://dourensystems.com/security/subprocessors)
-- Direct NDA Inquiry: [https://dourensystems.com/contact/](https://dourensystems.com/contact/)
