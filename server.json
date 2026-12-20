@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rodrigomcps/douren-systems-mcp",
+  "description": "Remote MCP server for Douren Systems: inspect PE/enterprise AI implementation capabilities, EU compliance guardrails (GDPR, NIS2, DORA, EU AI Act), pricing mechanics, and 100-day diagnostic scoping.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/rodrigomcps/douren-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dourensystems.com/mcp"
+    }
+  ]
+}
