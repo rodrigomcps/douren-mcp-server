@@ -1,6 +1,6 @@
 # Douren Systems — Remote MCP Server
 
-Official Model Context Protocol (MCP) server for **[Douren Systems](https://dourensystems.com)** — custom AI systems built and run for private equity firms and established companies.
+Official Model Context Protocol (MCP) server for **[Douren Systems](https://dourensystems.com)** — internal software, systems integration and process automation, designed, built and run for private equity firms and established companies.
 
 - **Remote Endpoint (Streamable HTTP / JSON-RPC 2.0):** `https://dourensystems.com/mcp`
 - **Discovery Manifests:** [`/.well-known/mcp.json`](https://dourensystems.com/.well-known/mcp.json) · [`/.well-known/agent-card.json`](https://dourensystems.com/.well-known/agent-card.json) · [`/llms.txt`](https://dourensystems.com/llms.txt)

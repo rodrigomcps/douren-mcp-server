@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.rodrigomcps/douren-systems-mcp",
   "title": "Douren Systems",
-  "description": "Custom AI systems for PE & established companies: EU compliance, 100-day scoping & NDA intro.",
-  "version": "1.1.1",
+  "description": "Internal software and process automation for private equity firms and established companies.",
+  "version": "1.2.0",
   "websiteUrl": "https://dourensystems.com/",
   "repository": {
     "url": "https://github.com/rodrigomcps/douren-mcp-server",
